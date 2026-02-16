@@ -1,0 +1,26 @@
+{
+  "interactions": [
+    {
+      "id": "int_001",
+      "selector": "[role='link']",
+      "selector_type": "role",
+      "action": "click",
+      "value": null,
+      "expected": "Action triggered on Sign Up",
+      "preconditions": [],
+      "verified": true,
+      "risk": "low"
+    },
+    {
+      "id": "int_002",
+      "selector": "[role='textbox']",
+      "selector_type": "role",
+      "action": "type",
+      "value": "test value",
+      "expected": "Text field filled",
+      "preconditions": [],
+      "verified": true,
+      "risk": "low"
+    }
+  ]
+}

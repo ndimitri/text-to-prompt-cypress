@@ -1,0 +1,40 @@
+{
+  "elements": [
+    {
+      "tag": "a",
+      "id": null,
+      "class": null,
+      "data-testid": null,
+      "data-cy": null,
+      "aria-label": null,
+      "role": "link",
+      "text": "Sign Up",
+      "interactive": true,
+      "visible": true,
+      "attributes": {
+        "href": "#"
+      },
+      "parent_path": "div > div > div",
+      "children_count": 0
+    },
+    {
+      "tag": "input",
+      "id": null,
+      "class": null,
+      "data-testid": null,
+      "data-cy": null,
+      "aria-label": null,
+      "role": "textbox",
+      "text": null,
+      "interactive": true,
+      "visible": true,
+      "attributes": {
+        "type": "text",
+        "placeholder": "E-mail address",
+        "name": "email"
+      },
+      "parent_path": "div > div > div",
+      "children_count": 0
+    }
+  ]
+}

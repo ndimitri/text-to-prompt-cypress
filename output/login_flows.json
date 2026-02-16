@@ -1,0 +1,17 @@
+{
+  "flows": [
+    {
+      "id": "flow_001",
+      "type": "generic",
+      "name": "Auto Generated Interaction Flow",
+      "description": "Automatically generated flow from detected interactions",
+      "step_ids": [
+        "int_001",
+        "int_002"
+      ],
+      "entry": "https://semantic-ui.com/examples/login.html",
+      "exit": "Interactions executed",
+      "expected_states": []
+    }
+  ]
+}
